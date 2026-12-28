@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Files - Nini</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.webp" class="logo">
+        <div class="brand"><strong>Nini - Admin Files</strong><span id="adminEmailDisplay">Checking login</span></div>
+        <div class="page"><div class="content">
+            <h2>Registration - Cleaners <span id="regCount"></span></h2>
+            <button class="btn" onclick="clearAllRegs()">Clear All Registration</button>
+            <div id="regList"><p>loading</p></div>
+            <h2>Booking - Clients <span id="bookCount"></span></h2>
+            <button class="btn" onclick="clearAllBooks()">Clear All Bookings</button>
+            <div id="bookList"><p>Loading....</p></div>
+            <button id="logoutBtn" class="btn">Logout</button>
+        </div></div>
+        <div id="modalOverlay" class="modal-overlay"><div id="modalBox" class="modal-box"></div></div>
+    </header>
+    
+</body>
+</html>

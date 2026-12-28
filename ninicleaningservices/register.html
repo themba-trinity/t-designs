@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nini Cleaning Services</title>
+    <meta name="description" content="Nini Cleaning Services">
+    <meta name="author" content="Thembinkosi Gumbo">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fontsgstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=opens+sans:wght@400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav id="menu">
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="register.html">Register</a> </li>
+                <li><a href="prices.html">Prices</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="book.html">Book Now</a></li>
+                <li><a href="register.html">Join As Cleaner</a></li>
+                <li><a href="admin-login.html">Agent Login</a></li>
+
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <section>
+            <div class="page"></div>
+            <div class="content">
+                <h2>Register As Cleaner / Nanny / Caregiver</h2>
+                <form id="registerForm"><div class="grid2"><label>Full Names <input name="fullNames" required></label>
+                <label>ID Number <input name="id" required></label></div>
+            <div class="grid2"><label>Phone <input name="phone" type="tel" required></label><label>Area <input name="area" required
+                placeholder="Where do you live"></label></div><label>Position <select name="position" required><option>Domestic</option>
+                <option>Nanny</option><option>Caregiver</option></select></label><label>Experience <textarea name="experience" rows="2"
+                    placeholder="How many years? Where did you work"></textarea></label>
+                <p><strong>Rules:</strong> No phone during work, No stealing, No friends at work, No photos of house/kids, No Gossip.</p>
+            <label>Sign below <canvas id="canvas"></canvas></label><button type="button" class="btn" onclick="clearCanvas()">Clear Signature</button>
+        <button class="btn btn-priamry" type="submit">Submit Registration</button></form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Thembinkosi Gumbo - South Africa</p>
+        <p>Last Modified<span id="lastModified"></span></p>
+        <a href="https://wa.me/27718358666" class="float-wa>">Whatsapp Us</a>
+        <p>Nini Cleaning Services | 0718 358 666 | ninicleaningservices@gmail.com | Cape Town</p>
+    </footer>
+</body>
+
+</html>
