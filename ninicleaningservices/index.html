@@ -1,75 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nini Cleaning Services</title>
-    <meta name="description" content="Nini Cleaning Services">
+
+    <title>Nini Cleaning Services | Cape Town</title>
+
+    <meta name="description"
+        content="Nini Cleaning Services offers trusted domestic cleaners, nannies and caregivers in Cape Town.">
+
     <meta name="author" content="Thembinkosi Gumbo">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fontsgstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=opens+sans:wght@400&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
         rel="stylesheet">
-        <link rel="stylesheet" href="styles/styles.css">
-        <script type="module" src="js-files/main.js"></script>
-        <script type="module" src="js-files/config.js"></script>
-        <script type="module" src="js-flies/modals.js"></script>
-        <script type="module" src="js-files/admin.js"></script>
-        <script type="module" src="js-files/auth.js"></script>
-        <script type="module" src="js-flies/register.js"></script>
-        <script type="module" src="js-files/reviews.js"></script>
-       
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="js-files/main.js" defer></script>
+    <script src="js-files/dates.js"></script>
+    <script type="module" src="js-files/config.js"></script>
+    <script type="module" src="js-flies/modals.js"></script>
+    <script type="module" src="js-files/admin.js"></script>
+    <script type="module" src="js-files/auth.js"></script>
+    <script type="module" src="js-flies/register.js"></script>
+    <script type="module" src="js-files/reviews.js"></script>
 </head>
+
 <body>
-    <header>
+
+    <header class="site-header">
+
+        <div class="brand">
+            <img src="images/nini-logo.jpeg" alt="Nini Cleaning Services Logo" class="logo" width="55" height="55">
+
+            <span>Nini Cleaning Services</span>
+        </div>
+
+        <button id="navBtn" class="hamburger" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">
+            &#9776;
+        </button>
+
         <nav id="menu">
             <ul class="navigation">
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="register.html">Register</a></li>
                 <li><a href="prices.html">Prices</a></li>
                 <li><a href="reviews.html">Reviews</a></li>
                 <li><a href="book.html">Book Now</a></li>
-                <li><a href="register.html">Join As Cleaner</a></li>
+                <li><a href="register.html">Join as Cleaner</a></li>
                 <li><a href="admin-login.html">Agent Login</a></li>
-                <li><a href="admin."></a>
-                </li>
-
             </ul>
         </nav>
 
     </header>
+
     <main>
+
+        <!-- HERO SECTION -->
+
         <section class="hero">
-            <img src="" alt="Nini Cleanings Services" width="auto" height="1200" loading="lazy">
-            <div class="text">
+
+            <div class="hero-content">
+
                 <h1>Sparkling Clean Homes With Nini's Touch</h1>
-                <p>Trusted Housekeepers, Nannies And Caregivers in Cape Town
-                    <a href="book.html" class="cta">Book a Cleaner</a><a href="register.html" class="cta">I Want Work</a>
+
+                <p>
+                    Trusted Housekeepers, Nannies and Caregivers
+                    in Cape Town.
                 </p>
 
-            </div>
-            <div class="page"><div class="content"><div class="grid3"><div class="card"></div></div></div></div>
-            <h2>Domestic</h2><p>Cleaning, Ironing, Washing. Full Time & Part Time</p>
-            <button class="btn-view" onclick="openModal('domestic')" View More></button>
-            <div class="card"></div>
-            <h2>Nanny</h2>
-            <p>Gentle Childcare,No shouting,safe and Loving</p><button class="btn-view" onclick="openModal('nanny')">View More</button>
-            <div class="card"><h2>Caregiver</h2><p>Elderly care, Frail care, day and night</p><button class="btn-view"
-                onclick="openModal('caregiver')">View More</button></div>
+                <div class="hero-buttons">
 
-                <h2>How it Works</h2><div class="grid3"><div class="card"><strong>1. Book / Register</strong><br>Fill in 1 minute Form</div>
-            <div class="card"><strong>2. We Call You</strong><br>Within 2 hours</div><div class="card"><strong>3. Interview</strong>
-            <br>We match you</div><div class="card"><strong>4. Start Work</strong><br>Clean & Happy</div></div>
+                    <a href="book.html" class="cta">
+                        Book a Cleaner
+                    </a>
+
+                    <a href="register.html" class="cta cta-green">
+                        I Want Work
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES SECTION -->
+
+        <section class="page">
+
+            <div class="content">
+
+                <h2 class="section-title">Our Services</h2>
+
+                <p class="section-description">
+                    Professional and reliable cleaning,
+                    childcare and caregiving services.
+                </p>
+
+                <div class="grid3">
+
+                    <!-- DOMESTIC -->
+
+                    <article class="card">
+
+                        <h3>Domestic Cleaning</h3>
+
+                        <p>
+                            Cleaning, ironing, washing and
+                            general household assistance.
+                        </p>
+
+                        <p>
+                            Full-time and part-time services available.
+                        </p>
+
+                        <button class="btn-view" type="button" data-modal="domestic">
+                            View More
+                        </button>
+
+                    </article>
+
+                    <!-- NANNY -->
+
+                    <article class="card">
+
+                        <h3>Nanny Services</h3>
+
+                        <p>
+                            Gentle, safe and loving childcare.
+                        </p>
+
+                        <p>
+                            Supporting families with reliable
+                            childcare assistance.
+                        </p>
+
+                        <button class="btn-view" type="button" data-modal="nanny">
+                            View More
+                        </button>
+
+                    </article>
+
+                    <!-- CAREGIVER -->
+
+                    <article class="card">
+
+                        <h3>Caregiver Services</h3>
+
+                        <p>
+                            Elderly care, frail care and
+                            personal assistance.
+                        </p>
+
+                        <p>
+                            Daytime and nighttime care options.
+                        </p>
+
+                        <button class="btn-view" type="button" data-modal="caregiver">
+                            View More
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HOW IT WORKS -->
+
+        <section class="page">
+
+            <div class="content">
+
+                <h2 class="section-title">How It Works</h2>
+
+                <div class="steps-grid">
+
+                    <div class="card step-card">
+                        <span class="step-number">1</span>
+
+                        <h3>Book or Register</h3>
+
+                        <p>
+                            Complete our simple online form.
+                        </p>
+                    </div>
+
+                    <div class="card step-card">
+                        <span class="step-number">2</span>
+
+                        <h3>We Contact You</h3>
+
+                        <p>
+                            Our team contacts you to discuss
+                            your requirements.
+                        </p>
+                    </div>
+
+                    <div class="card step-card">
+                        <span class="step-number">3</span>
+
+                        <h3>Interview</h3>
+
+                        <p>
+                            We help match clients with
+                            suitable service providers.
+                        </p>
+                    </div>
+
+                    <div class="card step-card">
+                        <span class="step-number">4</span>
+
+                        <h3>Start Service</h3>
+
+                        <p>
+                            Enjoy professional assistance
+                            for your household.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+
+        <section class="page">
+
+            <div class="content contact-section">
+
+                <h2>Contact Nini Cleaning Services</h2>
+
+                <p>
+                    Looking for a cleaner, nanny or caregiver?
+                </p>
+
+                <p>
+                    Contact our team in Cape Town.
+                </p>
+
+                <a href="https://wa.me/27718358666" class="cta cta-green" target="_blank" rel="noopener noreferrer">
+                    Chat on WhatsApp
+                </a>
+
+            </div>
 
         </section>
 
     </main>
+
+    <!-- MODAL WINDOW -->
+
+    <div id="serviceModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+        aria-hidden="true">
+
+        <div class="modal-box">
+
+            <button id="closeModal" class="modal-close" type="button" aria-label="Close modal">
+                &times;
+            </button>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <ul id="modalFeatures"></ul>
+
+            <a href="book.html" class="cta">
+                Book This Service
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
     <footer>
-<p>&copy; <span id="currentyear"></span> Thembinkosi Gumbo - South Africa</p>
-<p>Last Modified<span id="lastModified"></span></p>
-<a href="https://wa.me/27718358666" class="float-wa>">Whatsapp Us</a>
-<p>Nini Cleaning Services | 0718 358 666 | ninicleaningservices@gmail.com | Cape Town</p>
+
+        <p>
+            
+            Nini Cleaning Services Cape Town, South Africa
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:+27718358666">
+                071 835 8666
+            </a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:ninicleaningservices@gmail.com">
+                ninicleaningservices@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Website by Thembinkosi Gumbo || 078 490 7396
+            &copy; <span id="currentyear"></span>
+            Last Modified:<span id="lastModified"></span>
+        </p>
+
     </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+
+    <a href="https://wa.me/27718358666" class="float-wa" target="_blank" rel="noopener noreferrer">
+        WhatsApp Us
+    </a>
+
 </body>
+
 </html>
