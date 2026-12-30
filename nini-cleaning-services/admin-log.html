@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Agent Login - Nini</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <header><img src="images/logo.webp" class="logo">
+        <div class="brand"><strong>Nini</strong><span>Agent Only</span></div>
+    </header>
+    <div class="page" style="max-width:400px;margin:3rem auto">
+        <div class="content">
+            <h2>🔒 Agent Login</h2>
+            <p style="font-size:.85rem;color:#666">Only admin can see registrations & bookings</p>
+            <form id="loginForm"><label>Email (Username) <input id="loginEmail" type="email" required
+                        placeholder="ninicleaningservices@gmail.com"></label><label>Password <input id="loginPass" type="password"
+                        required placeholder="Your password"></label><button class="btn btn-primary"
+                    type="submit">Login</button>
+                <p id="loginMsg" style="color:red;font-weight:700;margin-top:.5rem"></p>
+            </form>
+        </div>
+    </div>
+    <footer>© Nini - Private</footer>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>
