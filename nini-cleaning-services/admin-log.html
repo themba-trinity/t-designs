@@ -1,33 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Agent Login - Nini</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agent Login | Nini Cleaning Services</title>
+
+    <meta name="description" content="Secure administrator login for Nini Cleaning Services.">
+
+    <meta name="author" content="Thembinkosi Gumbo">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/nini.css">
+
+    <!-- Supabase JavaScript Library -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Website JavaScript -->
+    <script src="js-files/config.js" defer></script>
+    <script src="js-files/auth.js" defer></script>
+
 </head>
 
 <body>
-    <header><img src="images/logo.webp" class="logo">
-        <div class="brand"><strong>Nini</strong><span>Agent Only</span></div>
-    </header>
-    <div class="page" style="max-width:400px;margin:3rem auto">
-        <div class="content">
-            <h2>🔒 Agent Login</h2>
-            <p style="font-size:.85rem;color:#666">Only admin can see registrations & bookings</p>
-            <form id="loginForm"><label>Email (Username) <input id="loginEmail" type="email" required
-                        placeholder="ninicleaningservices@gmail.com"></label><label>Password <input id="loginPass" type="password"
-                        required placeholder="Your password"></label><button class="btn btn-primary"
-                    type="submit">Login</button>
-                <p id="loginMsg" style="color:red;font-weight:700;margin-top:.5rem"></p>
-            </form>
+
+    <header>
+
+        <img src="images/nini-logo.jpeg" alt="Nini Cleaning Services logo" class="logo" width="60" height="60">
+
+        <div class="brand">
+            <strong>Nini Cleaning Services</strong>
+            <span>Agent Only</span>
         </div>
-    </div>
-    <footer>© Nini - Private</footer>
-    <script src="js/config.js"></script>
-    <script src="js/auth.js"></script>
+
+    </header>
+
+    <main>
+
+        <div class="page" style="max-width:400px;margin:3rem auto">
+
+            <div class="content">
+
+                <h1>🔒 Agent Login</h1>
+
+                <p style="font-size:.85rem;color:#666">
+                    Only authorized administrators can access
+                    registrations and bookings.
+                </p>
+
+                <form id="loginForm">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <input id="loginEmail" name="email" type="email" required autocomplete="username"
+                        placeholder="Enter your email address">
+
+                    <label for="loginPass">
+                        Password
+                    </label>
+
+                    <input id="loginPass" name="password" type="password" required autocomplete="current-password"
+                        placeholder="Enter your password">
+
+                    <button class="btn btn-primary" type="submit">
+                        Login
+                    </button>
+
+                    <p id="loginMsg" role="status" aria-live="polite"
+                        style="color:red;font-weight:700;margin-top:.5rem">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; Nini Cleaning Services - Private Admin Access</p>
+    </footer>
+
 </body>
 
 </html>

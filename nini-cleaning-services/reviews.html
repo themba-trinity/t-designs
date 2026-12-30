@@ -4,67 +4,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nini Cleaning Services</title>
-    <meta name="description" content="Nini Cleaning Services">
+
+    <title>Customer Reviews | Nini Cleaning Services</title>
+
+    <meta name="description" content="Read customer reviews and share your experience with Nini Cleaning Services.">
+
     <meta name="author" content="Thembinkosi Gumbo">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fontsgstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=opens+sans:wght@400&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400&display=swap"
         rel="stylesheet">
-        <link rel="stylesheet" href="styles/styles.css">
-        <script type="module" src="js-files/main.js"></script>
-        <script type="module" src="js-files/config.js"></script>
-        <script type="module" src="js-flies/modals.js"></script>
-        <script type="module" src="js-files/admin.js"></script>
-        <script type="module" src="js-files/auth.js"></script>
-        <script type="module" src="js-flies/register.js"></script>
-        <script type="module" src="js-files/reviews.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/nini.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="js-files/main.js"></script>
+    <script type="module" src="js-files/config.js"></script>
+    <script type="module" src="js-files/modals.js"></script>
+    <script type="module" src="js-files/admin.js"></script>
+    <script type="module" src="js-files/auth.js"></script>
+    <script type="module" src="js-files/register.js"></script>
+    <script type="module" src="js-files/reviews.js"></script>
 </head>
 
 <body>
+
     <header>
-        <nav id="menu">
+        <nav id="menu" aria-label="Main navigation">
             <ul class="navigation">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="register.html">Register</a></li>
                 <li><a href="prices.html">Prices</a></li>
-                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="reviews.html" aria-current="page">Reviews</a></li>
                 <li><a href="book.html">Book Now</a></li>
                 <li><a href="register.html">Join As Cleaner</a></li>
                 <li><a href="admin-login.html">Agent Login</a></li>
-
             </ul>
         </nav>
-
     </header>
+
     <main>
-        <section>
-            <div class="page">
-                <div class="content"><h2>⭐ What people say</h2></div>
+        <section class="page">
+            <div class="content">
+
+                <h1>⭐ What People Say</h1>
+
+                <!-- Reviews appear here -->
                 <div id="reviewList"></div>
-                <h3>Leave a review</h3>
-                <form id="revForm"><label>Your Name <input id="revName" required></label>
-                <label>Stars <select id="revStars"> <option value="5">⭐⭐⭐⭐⭐</option>
-                <option value="4">⭐⭐⭐⭐</option>
-            <option value="3">⭐⭐⭐</option>
-        <option value="2">⭐⭐</option>
-    <option value="1">⭐</option></select></label>
-<label>Your Review <textarea id="revText" required></textarea></label> <button class="btn btn-primary" type="submit">Post Review</button>
-<h3>Photos</h3><div class="gallery"><img src="https://picsum.photos/400/300?cleaning" onclick="openPhotoModal(this.src, 'Kitchen Deep Cleaning')">
-<img src="https://picsum.photos/400/300?house" onclick="openPhotoModal(thus.src, 'BathroomDeep Clean')">
-<img src="https://picsum.photos/400/300?baby" onclick="openPhotoModal(this.src, 'Happy Kids')"></div></form>
+
+                <!-- Review form -->
+                <h2>Leave a Review</h2>
+
+                <form id="revForm">
+
+                    <label for="revName">Your Name</label>
+                    <input type="text" id="revName" name="name" required>
+
+                    <label for="revStars">Stars</label>
+                    <select id="revStars" name="stars" required>
+                        <option value="5">⭐⭐⭐⭐⭐</option>
+                        <option value="4">⭐⭐⭐⭐</option>
+                        <option value="3">⭐⭐⭐</option>
+                        <option value="2">⭐⭐</option>
+                        <option value="1">⭐</option>
+                    </select>
+
+                    <label for="revText">Your Review</label>
+                    <textarea id="revText" name="review" rows="4" required>
+                    </textarea>
+
+                    <button class="btn btn-primary" type="submit">
+                        Post Review
+                    </button>
+
+                    <p id="reviewMsg" role="status" aria-live="polite"></p>
+
+                </form>
+
+                <!-- Photo Gallery -->
+                <h2>Photos</h2>
+
+                <div class="gallery">
+
+                    <img src="https://picsum.photos/400/300?cleaning" alt="Cleaning service gallery photo"
+                        loading="lazy" onclick="openPhotoModal(this.src, 'Kitchen Deep Cleaning')">
+
+                    <img src="https://picsum.photos/400/300?house" alt="House cleaning gallery photo" loading="lazy"
+                        onclick="openPhotoModal(this.src, 'Bathroom Deep Clean')">
+
+                    <img src="https://picsum.photos/400/300?baby" alt="Caregiving gallery photo" loading="lazy"
+                        onclick="openPhotoModal(this.src, 'Happy Kids')">
+
+                </div>
 
             </div>
         </section>
     </main>
+
     <footer>
-        <p>&copy; <span id="currentyear"></span> Thembinkosi Gumbo - South Africa</p>
-        <p>Last Modified<span id="lastModified"></span></p>
-        <a href="https://wa.me/27718358666" class="float-wa>">Whatsapp Us</a>
-        <p>Nini Cleaning Services | 0718 358 666 | ninicleaningservices@gmail.com | Cape Town</p>
+        <p>
+            &copy; <span id="currentyear"></span>
+            Thembinkosi Gumbo - South Africa
+        </p>
+
+        <p>
+            Last Modified:
+            <span id="lastModified"></span>
+        </p>
+
+        <a href="https://wa.me/27718358666" class="float-wa" target="_blank" rel="noopener noreferrer">
+            WhatsApp Us
+        </a>
+
+        <p>
+            Nini Cleaning Services |
+            0718 358 666 |
+            ninicleaningservices@gmail.com |
+            Cape Town
+        </p>
     </footer>
+
 </body>
 
 </html>
